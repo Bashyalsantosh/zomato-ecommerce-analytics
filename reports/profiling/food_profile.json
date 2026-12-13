@@ -1,0 +1,36 @@
+{
+    "file_name": "food.csv",
+    "total_rows": 371561,
+    "total_columns": 4,
+    "columns": [
+        {
+            "column_name": "Unnamed: 0",
+            "data_type": "int64",
+            "missing_values": 0,
+            "missing_percentage": 0.0,
+            "unique_values": 371561
+        },
+        {
+            "column_name": "f_id",
+            "data_type": "str",
+            "missing_values": 0,
+            "missing_percentage": 0.0,
+            "unique_values": 371561
+        },
+        {
+            "column_name": "item",
+            "data_type": "str",
+            "missing_values": 1,
+            "missing_percentage": 0.0,
+            "unique_values": 369355
+        },
+        {
+            "column_name": "veg_or_non_veg",
+            "data_type": "str",
+            "missing_values": 1,
+            "missing_percentage": 0.0,
+            "unique_values": 2
+        }
+    ],
+    "duplicate_rows": 0
+}

@@ -1,0 +1,92 @@
+{
+    "file_name": "users.csv",
+    "total_rows": 100000,
+    "total_columns": 12,
+    "columns": [
+        {
+            "column_name": "Unnamed: 0",
+            "data_type": "int64",
+            "missing_values": 0,
+            "missing_percentage": 0.0,
+            "unique_values": 100000
+        },
+        {
+            "column_name": "user_id",
+            "data_type": "int64",
+            "missing_values": 0,
+            "missing_percentage": 0.0,
+            "unique_values": 100000
+        },
+        {
+            "column_name": "name",
+            "data_type": "str",
+            "missing_values": 0,
+            "missing_percentage": 0.0,
+            "unique_values": 71251
+        },
+        {
+            "column_name": "email",
+            "data_type": "str",
+            "missing_values": 0,
+            "missing_percentage": 0.0,
+            "unique_values": 85662
+        },
+        {
+            "column_name": "password",
+            "data_type": "str",
+            "missing_values": 0,
+            "missing_percentage": 0.0,
+            "unique_values": 100000
+        },
+        {
+            "column_name": "Age",
+            "data_type": "int64",
+            "missing_values": 0,
+            "missing_percentage": 0.0,
+            "unique_values": 16
+        },
+        {
+            "column_name": "Gender",
+            "data_type": "str",
+            "missing_values": 0,
+            "missing_percentage": 0.0,
+            "unique_values": 2
+        },
+        {
+            "column_name": "Marital Status",
+            "data_type": "str",
+            "missing_values": 0,
+            "missing_percentage": 0.0,
+            "unique_values": 3
+        },
+        {
+            "column_name": "Occupation",
+            "data_type": "str",
+            "missing_values": 0,
+            "missing_percentage": 0.0,
+            "unique_values": 4
+        },
+        {
+            "column_name": "Monthly Income",
+            "data_type": "str",
+            "missing_values": 0,
+            "missing_percentage": 0.0,
+            "unique_values": 5
+        },
+        {
+            "column_name": "Educational Qualifications",
+            "data_type": "str",
+            "missing_values": 0,
+            "missing_percentage": 0.0,
+            "unique_values": 5
+        },
+        {
+            "column_name": "Family size",
+            "data_type": "int64",
+            "missing_values": 0,
+            "missing_percentage": 0.0,
+            "unique_values": 6
+        }
+    ],
+    "duplicate_rows": 0
+}

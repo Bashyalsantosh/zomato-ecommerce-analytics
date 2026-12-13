@@ -1,0 +1,57 @@
+{
+    "file_name": "orders.csv",
+    "total_rows": 150281,
+    "total_columns": 7,
+    "columns": [
+        {
+            "column_name": "Unnamed: 0",
+            "data_type": "int64",
+            "missing_values": 0,
+            "missing_percentage": 0.0,
+            "unique_values": 150281
+        },
+        {
+            "column_name": "order_date",
+            "data_type": "str",
+            "missing_values": 0,
+            "missing_percentage": 0.0,
+            "unique_values": 806
+        },
+        {
+            "column_name": "sales_qty",
+            "data_type": "int64",
+            "missing_values": 0,
+            "missing_percentage": 0.0,
+            "unique_values": 566
+        },
+        {
+            "column_name": "sales_amount",
+            "data_type": "int64",
+            "missing_values": 0,
+            "missing_percentage": 0.0,
+            "unique_values": 7983
+        },
+        {
+            "column_name": "currency",
+            "data_type": "str",
+            "missing_values": 0,
+            "missing_percentage": 0.0,
+            "unique_values": 3
+        },
+        {
+            "column_name": "user_id",
+            "data_type": "int64",
+            "missing_values": 0,
+            "missing_percentage": 0.0,
+            "unique_values": 77929
+        },
+        {
+            "column_name": "r_id",
+            "data_type": "float64",
+            "missing_values": 1617,
+            "missing_percentage": 1.08,
+            "unique_values": 148541
+        }
+    ],
+    "duplicate_rows": 0
+}
