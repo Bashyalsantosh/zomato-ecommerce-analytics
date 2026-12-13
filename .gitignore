@@ -1,14 +1,29 @@
+# Python
 .venv/
+venv/
 __pycache__/
 *.py[cod]
-.ipynb_checkpoints/
-.env
-*.log
+.pytest_cache/
 
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Raw and processed datasets
 data/raw/*
 data/processed/*
-logs/*
-
 !data/raw/.gitkeep
 !data/processed/.gitkeep
-!logs/.gitkeep
+
+# Logs and temporary files
+logs/*
+*.log
+.ipynb_checkpoints/
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
