@@ -19,7 +19,7 @@ This portfolio project explores an educational Zomato-themed dataset using Pytho
 
 **The goal is not simply to produce charts. It is to build an evidence-based analytics workflow in which every metric and join has a defensible meaning.**
 
-> **Dataset disclaimer:** This is an educational/public dataset, not verified official Zomato operational data. Findings should not be interpreted as statements about Zomato's actual business performance.
+
 
 ## 🎯 Current project status
 
