@@ -23,8 +23,7 @@ This portfolio project explores an educational Zomato-themed dataset using Pytho
 
 ## 🎯 Current project status
 
-<details>
-<summary><strong>Completed — data inspection and validation</strong></summary>
+
 
 - [x] Project structure and Git setup
 - [x] Initial profiling of users, orders and food datasets
