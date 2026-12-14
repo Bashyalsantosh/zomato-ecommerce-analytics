@@ -21,24 +21,6 @@ This portfolio project explores an educational Zomato-themed dataset using Pytho
 
 
 
-## 🎯 Current project status
-
-
-
-- [x] Project structure and Git setup
-- [x] Initial profiling of users, orders and food datasets
-- [x] Customer data validation
-- [x] Customer-to-orders reference validation
-- [x] Orders data-quality audit and anomaly investigation
-- [x] Orders cleaning pipeline with source-row traceability
-- [x] Cleaned-orders validation
-- [x] Orders record-grain investigation
-- [x] Food dataset validation
-- [x] Schema inventory and candidate-key review
-
-</details>
-
-<details>
 
 
 - [ ] Evidence-based relational data model and ERD
