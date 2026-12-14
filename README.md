@@ -40,7 +40,7 @@ This portfolio project explores an educational Zomato-themed dataset using Pytho
 </details>
 
 <details>
-<summary><strong>Planned — modeling and analytics</strong></summary>
+
 
 - [ ] Evidence-based relational data model and ERD
 - [ ] SQL data model and analytical queries
