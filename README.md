@@ -51,7 +51,7 @@ This portfolio project explores an educational Zomato-themed dataset using Pytho
 
 </details>
 
-**Current stage:** Data profiling, quality assurance and schema discovery. SQL analytics and dashboard results are not yet presented as completed work.
+
 
 ## 📂 Dataset inventory
 
